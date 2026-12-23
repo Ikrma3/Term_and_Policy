@@ -8,6 +8,7 @@ https://ikrma3.github.io/Term_and_Policy/
 | SkinScan | [skinscan/privacy.html](https://ikrma3.github.io/Term_and_Policy/skinscan/privacy.html) | [skinscan/terms.html](https://ikrma3.github.io/Term_and_Policy/skinscan/terms.html) |
 | Instant Invoice Receipt Maker | [invoice/privacy.html](https://ikrma3.github.io/Term_and_Policy/invoice/privacy.html) | [invoice/terms.html](https://ikrma3.github.io/Term_and_Policy/invoice/terms.html) |
 | Cat Games | [catgame/privacy.html](https://ikrma3.github.io/Term_and_Policy/catgame/privacy.html) | [catgame/terms.html](https://ikrma3.github.io/Term_and_Policy/catgame/terms.html) |
+| Valentine Week: Love Cards | [valentine/privacy.html](https://ikrma3.github.io/Term_and_Policy/valentine/privacy.html) | [valentine/terms.html](https://ikrma3.github.io/Term_and_Policy/valentine/terms.html) |
 | US Citizenship Prep | [citizenship/privacy.html](https://ikrma3.github.io/Term_and_Policy/citizenship/privacy.html) | [citizenship/terms.html](https://ikrma3.github.io/Term_and_Policy/citizenship/terms.html) |
 
 Contact: support@tefteq.com
